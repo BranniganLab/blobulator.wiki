@@ -1,0 +1,30 @@
+For each of the following, do blobs change height and color as expected:
+
+- [ ] When the mutation button is checked with a SNP
+- [ ] After adjusting the hydropathy slider
+- [ ] After adjusting the blob size slider
+- [ ] After adjusting the hydropathy numerical input
+- [ ] After adjusting the blob size numerical input
+- [ ] After clicking the hydropathy up and down buttons
+- [ ] After clicking the blob size up and down buttons
+
+- [ ] Check the download plots button
+- [ ] Check the download data button
+
+- [ ] Check that website links lead to the expected papers and websites
+- [ ] Check multiple SNP residues and make sure that they update correctly after selecting a new SNP
+- [ ] Run current regression tests with an introduced mutation.
+- [ ] Check uniprot and ensemble IDs for both a legitimate and false ID. Make sure that the expected protein is blobulated, and a valid error is shown in the case of a false ID
+- [ ] When the results page is loaded (on a non-full screen browser window) are all plots and “i” icons visible?
+- [ ] For each track, are all bars visible?
+- [ ] Load a large protein, does the browser load within 15 seconds?
+- [ ] Check links for SNP triangles, make sure they lead to the expected website
+- [ ] Does everything on both the result and home pages look aligned?
+- [ ] When clickable elements are selected, do they look as expected?
+- [ ] Does the terminal output anything when blobulation occurs?
+- [ ] Are SNP triangles centered over the correct residue?
+- [ ] Does the skyline update around the correct residues?
+- [ ] Does the result controls panel stay at the top of the page when scrolling?
+- [ ] When zooming, check that all figures update, resid labels are legible, and the skyline updates correctly.
+- [ ] Is the control panel correctly sized?
+- [ ] Do all tabs contain their expected content?
