@@ -1,5 +1,5 @@
 # Using the regression test checklist:
-Copy the checklist below (select "edit", copy everything from "For each of the following, do the blobs change..." to the end of the page. 
+Copy the checklist below (select "edit", copy everything from "For each of the following, do the blobs change..." to the end of the page). 
 
 Paste the checklist into a new github issue titled "Pulling main into production". As items are completed on the checklist, check them off on the issue. 
 
