@@ -1,5 +1,9 @@
 # Using the regression test checklist:
-* Copy the checklist below (select "edit", copy everything from "For each of the following, do the blobs change..." to the end of the page. Paste the checklist into a new github issue titled "Pulling main into production". As items are completed on the checklist, check them off on the issue. If and only if the checklist is complete, main can be pulled into production. Close the issue
+Copy the checklist below (select "edit", copy everything from "For each of the following, do the blobs change..." to the end of the page. 
+
+Paste the checklist into a new github issue titled "Pulling main into production". As items are completed on the checklist, check them off on the issue. 
+
+If and only if the checklist is complete, main can be pulled into production. Close the issue.
 
 For each of the following, do blobs change height and color as expected:
 
