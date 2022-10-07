@@ -18,6 +18,8 @@ For each of the following, do blobs change height and color as expected:
 - [ ] Check the download plots button
 - [ ] Check the download data button
 
+
+
 - [ ] Check that website links lead to the expected papers and websites
 - [ ] Check multiple SNP residues and make sure that they update correctly after selecting a new SNP
 - [ ] Run current regression tests with an introduced mutation.
