@@ -26,7 +26,7 @@ For each of the following, do blobs change height and color as expected:
 - [ ] Check uniprot and ensemble IDs for both a legitimate and false ID. Make sure that the expected protein is blobulated, and a valid error is shown in the case of a false ID
 - [ ] When the results page is loaded (on a non-full screen browser window) are all plots and “i” icons visible?
 - [ ] For each track, are all bars visible?
-- [ ] Load a large protein, does the browser load within 15 seconds?
+- [ ] Load a large protein, does the browser load within 1 minute?
 - [ ] Check links for SNP triangles, make sure they lead to the expected website
 - [ ] Does everything on both the result and home pages look aligned?
 - [ ] When clickable elements are selected, do they look as expected?
