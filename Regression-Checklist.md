@@ -39,3 +39,5 @@ For each of the following, do blobs change height and color as expected:
 - [ ] Do all tabs contain their expected content?
 
 - [ ] Blobulate the sequence GSGPPGPPGPPGPPGARGQAGVMGFPGPPGPPGPPGRAPTDQHIKQVCMRVIQEHFAEMAASLKRPDSGAT, and check that the smoothed kyte-doolittle hydropathies match those given by https://www.ebi.ac.uk/Tools/seqstats/emboss_pepinfo/
+
+- [] Does the NCPR coloring match that of the production site?
