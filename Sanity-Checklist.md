@@ -1,2 +1,6 @@
 Enrichment of dSNPs track:
-- [ ] Blobulate the following sequences, set hydropathy threshold to 0.2 (to set them to h-blobs), and check that they return the colors in parentheses: WA (light red),WAWAWAWAWA (light blue), WAWAWAWAWAWAWAWAWAWAWAWAWAWAWAWAWAWA (dark blue), WAWAWAWAWAWAWAWAWAWAWAWAWAWAWAWAWAWAWAWA (grey), WAWAWAWAWAWAWAWAWAWAWAWAWAWAWAWAWAWAWAWAWA (red)
+- Blobulate the following sequences and check that they return the colors in parentheses:
+  - [ ] WA (light red),WAWAWAWAWA (light blue) 
+  - [ ] WAWAWAWAWAWAWAWAWAWAWAWAWAWAWAWAWAWA (dark blue) 
+  - [ ] WAWAWAWAWAWAWAWAWAWAWAWAWAWAWAWAWAWAWAWA (grey) 
+  - [ ] WAWAWAWAWAWAWAWAWAWAWAWAWAWAWAWAWAWAWAWAWA (red)
