@@ -5,7 +5,7 @@ Paste the checklist into a new github issue titled "Pulling main into production
 
 If and only if the checklist is complete, main can be pulled into production. Close the issue.
 
-**NOTE:** If compute_blobs.py has been modified, the blobulator package needs to be reinstalled in order for any changes to propagate.
+**NOTE: If compute_blobs.py has been modified, the blobulator package needs to be reinstalled in order for any changes to propagate.**
 
 For each of the following, do blobs change height and color as expected:
 
