@@ -39,6 +39,7 @@ For each of the following, do blobs change height and color as expected:
 - [ ] When zooming, check that all figures update, resid labels are legible, and the skyline updates correctly.
 - [ ] Is the control panel correctly sized?
 - [ ] Do all tabs contain their expected content?
+- [ ] Are the track legends completely covered?
 
 - [ ] Blobulate the sequence GSGPPGPPGPPGPPGARGQAGVMGFPGPPGPPGPPGRAPTDQHIKQVCMRVIQEHFAEMAASLKRPDSGAT, and check that the smoothed kyte-doolittle hydropathies match those given by https://www.ebi.ac.uk/Tools/seqstats/emboss_pepinfo/
 
