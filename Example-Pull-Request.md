@@ -1,5 +1,7 @@
-Pull requestsd should contain the following: 
+Pull requestsd should contain the following:
+ 
 **Overview:** One or two sentences stating the goal of the pull request
+
 **To-dos:** Changes that the programmer(s) made to complete this overall goal. Checked off if and only if the change has been pushed to the branch that the PR is pulling from.
 
 **Example:**
