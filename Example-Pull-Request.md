@@ -9,9 +9,9 @@ This pull request will add the molstar plugin window to the blobulator dev site.
 
 **To-dos**
 
- [x] Give the user the option to upload a pdb to the blobulator website
- [x] Create molstar plugin
- [x] Create customizable representation in plugin window
- [x] Access blobulation ouput from plugin scripts
- [x] Represent blobs on representation
- [x] Adaptively change blobs in plugin as they're changed in the website
+- [x] Give the user the option to upload a pdb to the blobulator website
+- [x] Create molstar plugin
+- [x] Create customizable representation in plugin window
+- [x] Access blobulation ouput from plugin scripts
+- [x] Represent blobs on representation
+- [x] Adaptively change blobs in plugin as they're changed in the website
