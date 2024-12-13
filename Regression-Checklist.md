@@ -9,6 +9,8 @@ If and only if the checklist is complete, main can be pulled into production. Cl
 
 For each of the following, do blobs **across all tracks** change height and color as expected:
 
+- [ ] Set the hydropathy threshold to 0.0. (All tracks should show only an h-blob).
+- [ ] Set the length minimum to the length of the sequence. (All tracks should show only a p-blob).
 - [ ] When the mutation button is checked with a SNP
 - [ ] After adjusting the hydropathy slider
 - [ ] After adjusting the blob size slider
