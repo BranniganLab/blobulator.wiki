@@ -7,7 +7,7 @@ If and only if the checklist is complete, main can be pulled into production. Cl
 
 **NOTE: If compute_blobs.py has been modified, the blobulator package needs to be reinstalled in order for any changes to propagate.**
 
-For each of the following, do blobs change height and color as expected:
+For each of the following, do blobs **across all tracks** change height and color as expected:
 
 - [ ] When the mutation button is checked with a SNP
 - [ ] After adjusting the hydropathy slider
