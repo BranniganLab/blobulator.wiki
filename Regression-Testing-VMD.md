@@ -7,10 +7,11 @@ compare_to_blobulator.py
 ```
 
 ## Steps to use regression scripts
-1. The script pipeline starts by taking a pdb file in VMD, and running the script blobCheck.tcl which generates the blob assignments and stores those assignments in a file named blobTest.csv.
-2. Once generated acquire the FATSA sequence of the pbd file on the pdb website: https://www.rcsb.org/.
-3. Copy the FATSA sequence into compare_to_blobulator.py, a comment will mark the line to insert the sequence.
-4. Run compare_to_blobulator.py and it'll confirm any mismatched and at what index the mismatch occured.
+1. Load a protein into VMD.
+2. Blobulate the protein using the VMD plugin.
+3. To save the output of blobulation of the VMD plugin's blobulation algorithm, run `source blobCheck.tcl` from VMD's tk console.
+4. Retrieve the sequence for the pdb, and assign it to the sequence variable in `compare_to_blobulator.py` (line 149, replace alpha synuclein's sequence with the protein you're testing).
+5. Run `python3 compare_to_blobulator.py` and it'll confirm any mismatched and identify the index of the mismatch.
 
 ### Example sequence
 compare_to_blobulator.py by default contains the FATSA sequence for alpha synuclien:https://www.rcsb.org/structure/1XQ8
