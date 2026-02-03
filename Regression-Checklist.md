@@ -46,3 +46,5 @@ For each of the following, do blobs **across all tracks** change height and colo
 - [ ] Blobulate the sequence GSGPPGPPGPPGPPGARGQAGVMGFPGPPGPPGPPGRAPTDQHIKQVCMRVIQEHFAEMAASLKRPDSGAT, and check that the smoothed kyte-doolittle hydropathies match those given by https://www.ebi.ac.uk/Tools/seqstats/emboss_pepinfo/
 
 - [ ] Does the NCPR coloring match that of the production site?
+- [ ] Does the structure viewer update when settings are changed?
+- [ ] Are the residues in the displayed structure correctly displayed as an h- s- or p-blob?
