@@ -1,9 +1,8 @@
 # Using the regression test checklist:
-Copy the checklist below (select "edit", copy everything from "For each of the following, do the blobs change..." to the end of the page). 
-
-Paste the checklist into a new github issue titled "Pulling main into production". As items are completed on the checklist, check them off on the issue. 
-
-If and only if the checklist is complete, main can be pulled into production. Close the issue.
+1. Copy the checklist below (select "edit", copy everything from "For each of the following, do the blobs change..." to the end of the page). 
+2. Create a new PR from development into production
+3. Paste the checklist into a comment on the PR. As items are completed on the checklist, check them off. 
+4. If and only if the checklist is complete, main can be merged into production.
 
 **NOTE: If compute_blobs.py has been modified, the blobulator package needs to be reinstalled in order for any changes to propagate.**
 
